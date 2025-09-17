@@ -32,6 +32,7 @@ public class MaintainDistanceFromTarget : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (!transform) return;
 
         float currentDistance = Vector3.Distance(transform.position, _target.position);
         float error = currentDistance - _targetDistance;
